@@ -4,9 +4,10 @@ Q & A
 
 #### Q: How to enable Web Socket API connection?
 
-For running Web Socket API service, you need configure and start websocket_api daemon. Configuration for websocket_api daemon are stored at `application.yml` under `WebSocket Streaming API settings` section.
+For enable Web Socket API connection, you need configure and start websocket_api daemon.
 
-##### Configure Web Socket API:
+Configurations are stored at `application.yml` under `WebSocket Streaming API settings` section.
+
 ```conf
 # WebSocket Streaming API settings
 # --------------------------------------------------------------
