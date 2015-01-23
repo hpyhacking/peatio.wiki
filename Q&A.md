@@ -1,7 +1,7 @@
-Q & A
----
 - Q: How to running Web Socket API service?
 - Q: How to enable Web Socket API connection?
+
+---
 
 #### Q: How to running Web Socket API service?
 
