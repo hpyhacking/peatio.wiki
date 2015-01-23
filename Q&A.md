@@ -1,0 +1,1 @@
+#### Q: How to enable Web Socket API connection
