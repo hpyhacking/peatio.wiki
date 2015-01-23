@@ -1,10 +1,11 @@
 Q & A
 ---
-- [Q: How to enable Web Socket API connection?](Q&A#q-how-to-enable-web-socket-api-connection)
+- Q: How to running Web Socket API service?
+- Q: How to enable Web Socket API connection?
 
-#### Q: How to enable Web Socket API connection?
+#### Q: How to running Web Socket API service?
 
-For enable Web Socket API connection, you need configure and start websocket_api daemon.
+For running Web Socket API service, you need configure and start websocket_api daemon.
 
 Configurations are stored at `application.yml` under `WebSocket Streaming API settings` section.
 
@@ -27,3 +28,7 @@ bundle exec daemon:websocket_api:start
 ```bash
 bundle exec daemon:websocket_api:stop
 ```
+
+#### Q: How to enable Web Socket API connection?
+
+https://github.com/peatio/peatio-client-ruby#streaming-api-client
