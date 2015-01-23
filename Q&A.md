@@ -1,6 +1,6 @@
 Q & A
 ---
-- Q: How to enable Web Socket API connection?
+- [Q: How to enable Web Socket API connection?](Q&A#q-how-to-enable-web-socket-api-connection)
 
 #### Q: How to enable Web Socket API connection?
 
