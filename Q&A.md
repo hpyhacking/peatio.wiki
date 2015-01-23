@@ -31,4 +31,5 @@ bundle exec daemon:websocket_api:stop
 
 #### Q: How to enable Web Socket API connection?
 
+Use stream api client, peatio-client-ruby for example:
 https://github.com/peatio/peatio-client-ruby#streaming-api-client
