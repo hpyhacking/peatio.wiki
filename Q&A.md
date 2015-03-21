@@ -34,7 +34,9 @@ Use stream api client, please use official
 
 #### Q: How to configure SMTP server for send application email?
 
-For enable send email via a SMTP server, the first thing is create an account at your email sending service. We highly recommend [Mailgun](http://www.mailgun.com), You could also use Amazon SES, but Gmail is not recommended production websites!
+Note: The Peatio exchange doesn't rely on some third-party services like SMTP server in development mode, and there is a convenience way to review all send out mails by visit [http://localhost:3000/mails](http://localhost:3000/mails).
+
+For enable send email via a SMTP server in production server, the first thing is create an account at your email sending service. We highly recommend [Mailgun](http://www.mailgun.com), You could also use Amazon SES, but Gmail is not recommended production websites!
 
 Once your account is prepared, you need to add or modify following configuration information at `config/application.yml`, then restart both web server and `notification` daemon.
 
