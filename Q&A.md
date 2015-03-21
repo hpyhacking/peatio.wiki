@@ -11,7 +11,7 @@ For running Web Socket API service, you need configure and start websocket_api d
 
 Configurations are stored at `application.yml` under `WebSocket Streaming API settings` section.
 
-```conf
+```yaml
 # WebSocket Streaming API settings
 # --------------------------------------------------------------
 WEBSOCKET_HOST: 0.0.0.0
@@ -39,6 +39,9 @@ For enable send email via a SMTP server, the first thing is create an account at
 Once your account is prepared, you need to add or modify following configuration information at `config/application.yml`, then restart both web server and `notification` daemon.
 
 ```yaml
+  # below settings only in production env
+  # system notify mail settings
+  # --------------------------------------------------------------
   SMTP_PORT: 587
   SMTP_DOMAIN: your_domain.com
   SMTP_ADDRESS: smtp.mailgun.org
