@@ -21,13 +21,9 @@ WEBSOCKET_PORT: 8080
 #WEBSOCKET_SSL_CERT: 'your_server.crt'
 ```
 
-##### start it
+##### About start and stop `web socket` api daemon
 ```bash
 bundle exec daemon:websocket_api:start
-```
-
-##### stop it
-```bash
 bundle exec daemon:websocket_api:stop
 ```
 
