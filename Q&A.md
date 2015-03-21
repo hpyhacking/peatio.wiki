@@ -51,7 +51,7 @@ Once your account is prepared, you need to add or modify following configuration
   SMTP_AUTHENTICATION: plain
 ```
 
-About restart notification daemon:
+##### About restart notification daemon:
 
 ```bash
 bundle exec rake daemon:notification:stop
