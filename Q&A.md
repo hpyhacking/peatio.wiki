@@ -38,9 +38,9 @@ Use stream api client, please use official
 
 #### Q: How to configure SMTP server for send application email?
 
-For enable send application email via an SMTP server at production server, the first thing is create an account at your email sending service. We highly recommend [Mailgun](http://www.mailgun.com), You could also use Amazon SES, but Gmail is not recommended production websites!
+For enable send email via a SMTP server, the first thing is create an account at your email sending service. We highly recommend [Mailgun](http://www.mailgun.com), You could also use Amazon SES, but Gmail is not recommended production websites!
 
-Once you've prepared the account, you need to add or modify following configuration information at `config/application.yml`, then restart both web server and `notification` daemon.
+Once your account is prepared, you need to add or modify following configuration information at `config/application.yml`, then restart both web server and `notification` daemon.
 
 ```yaml
   SMTP_PORT: 587
