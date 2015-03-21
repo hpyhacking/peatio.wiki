@@ -1,7 +1,7 @@
 ### # Question list
 - [Q: How to running Web Socket API service?](Q&A#q-how-to-running-web-socket-api-service)
 - [Q: How to enable Web Socket API connection?](Q&A#q-how-to-enable-web-socket-api-connection)
-- [Q: How to configure SMTP server for send application email?]
+- [Q: How to configure SMTP server for send application email?](Q&A#q-how-to-configure-smtp-server-for-send-application-email)
 
 ---
 
