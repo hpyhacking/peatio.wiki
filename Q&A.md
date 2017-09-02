@@ -49,7 +49,7 @@ Once your account is prepared, you need to add or modify following configuration
   SMTP_ADDRESS: smtp.mailgun.org
   SMTP_USERNAME: your_mailgun_account
   SMTP_PASSWORD: your_mailgun_password
-  SMTP_AUTHENTICATION: plain
+  SMTP_AUTHENTICATION: leave blank
 ```
 
 ##### About restart notification daemon:
